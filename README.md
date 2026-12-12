@@ -67,5 +67,5 @@ Here are some highlights from my portfolio. Feel free to explore the repositorie
 
 I am currently open to new opportunities as a Data Scientist or AI/ML Engineer. 
 
-- 💼 **LinkedIn:** [linkedin.com/in/miguelquirogacampos](https://linkedin.com/in/miguelquirogacampos)
+- 💼 **LinkedIn:** [linkedin.com/in/miguelquirogacampos](https://www.linkedin.com/in/miguel-quiroga-campos/)
 - 📧 **Email:** [miguelquirogacampos@gmail.com](mailto:miguelquirogacampos@gmail.com)
